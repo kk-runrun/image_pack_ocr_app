@@ -1,0 +1,6 @@
+streamlit
+pandas
+Pillow
+pytesseract
+requests
+openpyxl
